@@ -1,0 +1,21 @@
+{
+  "name": "Hidden Dimension",
+  "short_name": "HiddenDimension",
+  "description": "Expanding the Dimension of Gaming Experience® — Game Development, AR, VR, MR, Multiplayer & Gamification Solutions.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0a0a0f",
+  "background_color": "#0a0a0f",
+  "icons": [
+    {
+      "src": "assets/img/hidden.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/hidden.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
