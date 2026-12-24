@@ -1,630 +1,899 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hidden Dimension Technology">
-    <meta name="author" content="Hidden Dimension">
-
-    <title>Hidden Dimension®</title>
-    <link rel="icon" href="./img/logo.png">
-    <!-- Bootstrap core CSS -->
-    <link href="css/bootstrap.css" rel="stylesheet">
-    <!-- Add custom CSS here -->
-    <link href="css/slidefolio.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/mobile-responsive.css">
-
-    <!-- Font Awesome -->
-    <link href="font-awesome/css/font-awesome.min.css" rel="stylesheet">
-</head>
-<body>
-<!-- Header Area -->
-<div id="top" class="header">
-    <div class="vert-text">
-        <img class="img-rounded" alt="Company Logo" src="./img/hidden.png"/>
-        <h2 style="font-family:United Kingdom,serif;">Hidden Dimension®</h2>
-        <h5 style="font-family:United Kingdom,serif;"> Expanding the dimension of gaming experience.</h5>
-        <br>
-        <a href="#about" class="btn btn-top">View More</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hidden Dimension — Expanding the Dimension of Gaming Experience</title>
+    <meta
+      name="description"
+      content="Hidden Dimension Technology® — Game Development, Augmented Reality (AR), Virtual Reality (VR), Mixed Reality (MR), Online Multiplayer, and Gamification Solutions."
+    />
+    <meta property="og:title" content="Hidden Dimension" />
+    <meta
+      property="og:description"
+      content="Expanding the Dimension of Gaming Experience® — Game development studio building original IP and partner titles across mobile, PC and online."
+    />
+    <meta property="og:image" content="assets/img/hidden.png" />
+    <meta name="theme-color" content="#0a0a0f" />
+    <link rel="icon" type="image/png" href="assets/img/hidden.png" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Fixed Global Ambient Backdrop -->
+    <div class="ambient-backdrop" aria-hidden="true">
+      <div class="ambient-glow-top"></div>
+      <div class="ambient-glow-bottom"></div>
+      <div class="ambient-vignette"></div>
+      <div class="ambient-grid"></div>
     </div>
-</div>
-<!-- /Header Area -->
-<div id="nav">
-    <!-- Navigation -->
-    <nav class="navbar navbar-new" role="navigation">
-        <div class="container">
-            <!-- Brand and toggle get grouped for better mobile display -->
-            <div class="navbar-header">
-                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#mobilemenu">
-                    <span class="sr-only">Toggle navigation</span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                    <span class="icon-bar"></span>
-                </button>
-                <a href="#" class="navbar-brand" style="font-family:United Kingdom;">Hidden Dimension Technology</a>
-            </div>
-            <div class="collapse navbar-collapse" id="mobilemenu">
 
-                <ul class="nav navbar-nav navbar-right text-center">
-                    <li><a href="#top"><i class="service-icon fa fa-home"></i>&nbsp;Home</a></li>
-                    <li><a href="#about"><i class="service-icon fa fa-info"></i>&nbsp;About</a></li>
-                    <li><a href="#news"><i class="service-icon fa fa-globe"></i>&nbsp;News</a></li>
-                    <li><a href="#media"><i class="service-icon fa fa-laptop"></i>&nbsp;Media</a></li>
-                    <li><a href="#games"><i class="service-icon fa fa-gamepad"></i>&nbsp;Games</a></li>
-                    <li><a href="http://hiddendimensiontechnology.blogspot.com/"><i
-                            class="service-icon fa fa-google-plus"></i>&nbsp;Blog</a></li>
-                    <li><a href="#contact"><i class="service-icon fa fa-envelope"></i>&nbsp;Contact</a></li>
-                </ul>
-            </div><!-- /.navbar-collapse -->
+    <!-- Fixed Navigation Bar -->
+    <nav id="navbar" class="navbar" aria-label="Main navigation">
+      <div class="container-xl navbar-inner">
+        <a href="#top" class="brand-link">
+          <img src="assets/img/hidden.png" alt="Hidden Dimension Logo" class="brand-logo" />
+          <span class="brand-name">
+            <span>Hidden</span><span class="gradient-text-primary">Dimension</span>
+          </span>
+        </a>
+
+        <div class="nav-links">
+          <a href="#about" class="nav-link">
+            About
+            <span class="nav-link-underline"></span>
+          </a>
+          <a href="#services" class="nav-link">
+            Services
+            <span class="nav-link-underline"></span>
+          </a>
+          <a href="#games" class="nav-link">
+            Games
+            <span class="nav-link-underline"></span>
+          </a>
+          <a href="#contact" class="nav-link">
+            Contact
+            <span class="nav-link-underline"></span>
+          </a>
         </div>
+
+        <div class="nav-cta-group">
+          <a href="#contact" id="navCtaBtn" class="nav-cta">Get in Touch</a>
+          <button
+            type="button"
+            id="mobileMenuBtn"
+            class="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" x2="20" y1="12" y2="12"></line>
+              <line x1="4" x2="20" y1="6" y2="6"></line>
+              <line x1="4" x2="20" y1="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobileDrawer" class="mobile-drawer">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#games">Games</a>
+        <a href="#contact">Contact</a>
+      </div>
     </nav>
-    <!-- /Navigation -->
-</div>
-<!-- About -->
-<div id="about" class="about_us">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <h2>About</h2>
-                <!-- <p class="lead">Enter data of about</p> -->
-                <Div class="container" align="Justify">
-                    <p class="lead">Welcome to <b>Hidden Dimensions Technology®</b> — where the future of gaming is not
-                        just envisioned but brought to life. As a premier gaming technology company, we are dedicated to
-                        pushing the boundaries of interactive entertainment. Our expertise spans across <b>Game
-                            Development, Augmented Reality (AR), Virtual Reality (VR), Mixed Reality (MR), Online,
-                            Multiplayer</b> and <b>Gamification Solutions</b>, ensuring a comprehensive suite of
-                        services that cater to the most discerning clients. </p>
-                    <p class="lead">With a legacy of over 50 bespoke games, our journey is marked by a relentless
-                        pursuit of perfection and a deep understanding of the gaming landscape. Our team of visionary
-                        designers, developers, and storytellers work in unison to create experiences that captivate,
-                        engage, and thrill. From the depths of immersive worlds to the heights of augmented realities,
-                        we craft every game with a meticulous attention to detail and an unwavering commitment to
-                        quality.</p>
-                    <p class="lead">At Hidden Dimensions Technology®, innovation is our cornerstone. We harness the
-                        latest technologies to deliver gaming solutions that are not just state-of-the-art but also
-                        ahead of their time. Our creative process is fueled by a philosophy that transcends traditional
-                        gaming paradigms, allowing us to deliver experiences that are richly designed, deeply immersive,
-                        and endlessly entertaining.</p>
-                    <p class="lead">As we look to the horizon, our ambition is to redefine the gaming industry. We are
-                        on a quest to become the beacon of gaming innovation, setting new standards and pioneering
-                        technologies that will dictate the trends of tomorrow. Our roadmap for the next five years is
-                        ambitious yet achievable — to emerge as the leader in gaming technology, synonymous with
-                        excellence and innovation.</p>
-                    <p class="lead">Join us at <b>Hidden Dimensions Technology®</b> as we embark on this exhilarating
-                        journey, crafting the next generation of gaming experiences that go beyond play — they inspire,
-                        they transform, and they leave a lasting impression.</p>
+
+    <main id="top" class="main-wrap">
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="hero-canvas-wrap">
+          <canvas id="heroCanvas" class="hero-canvas"></canvas>
+          <div class="hero-canvas-overlay"></div>
+        </div>
+
+        <div id="heroEmblem" class="hero-emblem">
+          <div class="hero-emblem-inner">
+            <img src="assets/img/hidden.png" alt="Hidden Dimension Logo" />
+          </div>
+        </div>
+
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span>Hidden</span><span class="gradient-text-primary"> Dimension</span>
+          </h1>
+          <p class="hero-tagline">
+            Expanding the Dimension of Gaming Experience<sup>&reg;</sup>
+          </p>
+
+          <div class="hero-actions">
+            <a href="#games" id="exploreGamesBtn" class="btn-hero-primary">
+              <span>Explore Our Games</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-value gradient-text-cyan">50+</div>
+              <div class="hero-stat-label">Games Built</div>
+            </div>
+            <div>
+              <div class="hero-stat-value gradient-text-cyan">10+</div>
+              <div class="hero-stat-label">Years Experience</div>
+            </div>
+            <div>
+              <div class="hero-stat-value gradient-text-cyan">12</div>
+              <div class="hero-stat-label">Countries</div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+          <span class="scroll-indicator-dot"></span>
+        </a>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about-section">
+        <div class="about-bg-accent" aria-hidden="true"></div>
+        <div class="container-xl">
+          <div class="about-grid">
+            <div class="reveal reveal-left">
+              <span class="section-eyebrow">About Us</span>
+              <h2 class="section-heading">
+                Where the Future of
+                <span class="gradient-text-primary"> Gaming </span>Comes to Life
+              </h2>
+              <p class="about-p1">
+                At Hidden Dimension Technology<sup>&reg;</sup>, we are dedicated to pushing the
+                boundaries of interactive entertainment. Our expertise spans across Game Development,
+                Augmented Reality (AR), Virtual Reality (VR), Mixed Reality (MR), Online
+                Multiplayer, and Gamification Solutions.
+              </p>
+              <p class="about-p2">
+                With a legacy of over 50 bespoke games, our journey is marked by a relentless pursuit
+                of perfection and a deep understanding of the gaming landscape. Our team of
+                visionary designers, developers, and storytellers work in unison to create
+                experiences that captivate, engage, and thrill. Much of that work ships under
+                publisher NDA, so only part of it is shown here.
+              </p>
+              <a href="#contact" class="about-link">
+                <span>Start a conversation</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+            </div>
+
+            <div class="features-grid reveal reveal-right">
+              <div class="feature-card reveal-stagger" style="--stagger: 0">
+                <div class="feature-icon-box">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path>
+                  </svg>
                 </div>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- /About -->
-<!-- News -->
-<div id="news" class="news_feed">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-8 col-md-offset-2 text-center">
-                <h2 style="color:white;">News Feed</h2>
-                <p class="lead" style="color:white;">Stay tuned to get the latest updates</p>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- /News -->
-<!-- Media -->
-<div id="services" class="services">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-4 col-md-offset-4 text-center">
-                <h2>Media</h2>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-md-4 text-center">
-                <div class="service-item">
-                    <i class="service-icon fa fa-camera-retro fa-3x"></i>
-                    <h3>Portrait</h3>
-                    <p>Ad has dicat ridens consetetur, eos eu option persius. Mollis cotidieque conclusionemque per id,
-                        ne nam alienum liberavisse. </p>
+                <h3 class="feature-title">Innovation First</h3>
+                <p class="feature-desc">
+                  Pioneering technologies that shape the future of interactive entertainment
+                </p>
+              </div>
+
+              <div class="feature-card reveal-stagger" style="--stagger: 1">
+                <div class="feature-icon-box">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <circle cx="12" cy="12" r="6"></circle>
+                    <circle cx="12" cy="12" r="2"></circle>
+                  </svg>
                 </div>
-            </div>
-            <div class="col-md-4 text-center">
-                <div class="service-item">
-                    <i class="service-icon fa fa-camera fa-3x"></i>
-                    <h3>Black & white</h3>
-                    <p>In mea similique vulputate, ea cum amet malorum dissentiunt. Qui deleniti aliquando cu, ullum
-                        soluta his an, id inani salutatus sit.</p>
+                <h3 class="feature-title">Precision Crafted</h3>
+                <p class="feature-desc">
+                  Meticulous attention to detail in every pixel and line of code
+                </p>
+              </div>
+
+              <div class="feature-card reveal-stagger" style="--stagger: 2">
+                <div class="feature-icon-box">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path>
+                    <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path>
+                    <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path>
+                  </svg>
                 </div>
-            </div>
-            <div class="col-md-4 text-center">
-                <div class="service-item">
-                    <i class="service-icon fa fa-globe fa-3x"></i>
-                    <h3>Web Design</h3>
-                    <p>Ad has dicat ridens consetetur, eos eu option persius. Mollis cotidieque conclusionemque per id,
-                        ne nam alienum liberavisse.</p>
+                <h3 class="feature-title">Immersive Worlds</h3>
+                <p class="feature-desc">
+                  Creating experiences that captivate and transport players
+                </p>
+              </div>
+
+              <div class="feature-card reveal-stagger" style="--stagger: 3">
+                <div class="feature-icon-box">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                    <path d="M2 12h20"></path>
+                  </svg>
                 </div>
+                <h3 class="feature-title">Global Reach</h3>
+                <p class="feature-desc">Delivering gaming solutions to clients worldwide</p>
+              </div>
             </div>
+          </div>
         </div>
-    </div>
-</div>
-<!-- /Media -->
-<!-- Games -->
-<div id="games" class="games">
-    <div class="container">
-        <div class="row push50">
-            <div class="col-md-6 col-md-offset-3 text-center">
-                <h2 style="color:white;">Games</h2>
-                <h3>
-                    <span class="filter label label-default" data-filter="all">ALL</span>
-                    <span class="filter label label-default" data-filter="casino">Casino</span>
-                    <span class="filter label label-default" data-filter="racing">Racing</span>
-                    <span class="filter label label-default" data-filter="kids">Kids</span>
-                    <span class="filter label label-default" data-filter="war">War</span>
-                    <span class="filter label label-default" data-filter="puzzle">Puzzle</span>
-                </h3>
-                <Br>
-            </div>
-        </div>
+      </section>
 
-        <div class="row">
+      <!-- Services Section -->
+      <section id="services" class="services-section">
+        <div class="services-glow" aria-hidden="true"></div>
+        <div class="container-xl">
+          <div class="section-header-center reveal">
+            <span class="section-eyebrow">Our Expertise</span>
+            <h2 class="section-heading">
+              Comprehensive<span class="gradient-text-primary"> Gaming Solutions</span>
+            </h2>
+            <p class="section-subtitle">
+              From concept to reality, we deliver end-to-end gaming experiences using the latest
+              technologies and creative innovation.
+            </p>
+          </div>
 
-            <div class="gallery">
-
-                <ul id="Grid" class="gcontainer">
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix casino" data-cat="casino">
-                        <a data-toggle="modal" data-target="#casino1" class="mix-cover">
-                            <img class="horizontal" src="img/casino1.jpeg" alt="casino 1" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">Roulette Fun</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix casino" data-cat="casino">
-                        <a data-toggle="modal" data-target="#casino2" class="mix-cover green">
-                            <img class="vertical" src="img/casino2.jpg" alt="casino 2" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span
-                                    class="title">Texas Hold'em Poker</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix casino" data-cat="casino">
-                        <a data-toggle="modal" data-target="#casino3" class="mix-cover green">
-                            <img class="vertical" src="img/casino3.png" alt="casino 3" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span
-                                    class="title">Casino All in One</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix kids" data-cat="graphics">
-                        <a data-toggle="modal" data-target="#kids1" class="mix-cover">
-                            <img class="horizontal" src="img/kids1.jpg" alt="kids 1" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span
-                                    class="title">Princess Fashion Girl</span></span>
-                        </a>
-                    </li>
-                    
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix kids" data-cat="graphics">
-                        <a data-toggle="modal" data-target="#kids2" class="mix-cover">
-                            <img class="horizontal" src="img/kids2.png" alt="kids 2" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">Kids Platformer</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix kids" data-cat="portraits">
-                        <a data-toggle="modal" data-target="#kids3" class="mix-cover">
-                            <img class="horizontal" src="img/kids3.jpg" alt="kids 3" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">Kids River Run</span></span>
-                        </a>
-                    </li>
-                    
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix racing" data-cat="racing">
-                        <a data-toggle="modal" data-target="#racing1" class="mix-cover">
-                            <img class="horizontal" src="img/racing1.jpg" alt="racing 1" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">Speed F1 Racing</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix racing" data-cat="racing">
-                        <a data-toggle="modal" data-target="#racing2" class="mix-cover">
-                            <img class="horizontal" src="img/racing2.jpg" alt="racing 2" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">Drift Bike Racing</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix racing" data-cat="racing">
-                        <a data-toggle="modal" data-target="#racing3" class="mix-cover green">
-                            <img class="vertical" src="img/racing3.png" alt="racing 3" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">Speed Racing Max</span></span>
-                        </a>
-                    </li>
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix war" data-cat="nature">
-                        <a data-toggle="modal" data-target="#war1" class="mix-cover">
-                            <img class="horizontal" src="img/war1.jpg" alt="war 1" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">War of Civilizations</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix war" data-cat="nature">
-                        <a data-toggle="modal" data-target="#war2" class="mix-cover">
-                            <img class="horizontal" src="img/war2.jpg" alt="war 2" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">Age of World Domination</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix war" data-cat="portrait">
-                        <a data-toggle="modal" data-target="#war3" class="mix-cover green">
-                            <img class="vertical" src="img/war3.png" alt="War 3" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">War Commander Heroes</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix puzzle" data-cat="nature">
-                        <a data-toggle="modal" data-target="#puzzle1" class="mix-cover">
-                            <img class="horizontal" src="img/puzzle1.jpg" alt="puzzle 1" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">Mine Platformer</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix puzzle" data-cat="nature">
-                        <a data-toggle="modal" data-target="#puzzle2" class="mix-cover">
-                            <img class="horizontal" src="img/puzzle2.jpg" alt="puzzle 2" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">Princess Brain Teaser</span></span>
-                        </a>
-                    </li>
-
-                    <li class="col-md-4 col-sm-4 col-xs-12 mix puzzle" data-cat="portrait">
-                        <a data-toggle="modal" data-target="#puzzle3" class="mix-cover green">
-                            <img class="vertical" src="img/puzzle3.jpg" alt="puzzle 3" height="200" width="100">
-                            <span class="overlay"><span class="valign"></span><span class="title">Logic Quests</span></span>
-                        </a>
-                    </li>
-                </ul>
-
-                <!-- Load Photo in Modal -->
-                <div class="modal fade" id="casino1" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Roulette Fun</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="casino 1" src="img/casino1.jpeg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="casino2" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Texas Hold'em Poker</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="casino 2" src="img/casino2.jpg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="casino3" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Casino All in One</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="casino 3" src="img/casino3.png"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="racing1" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Speed F1 Racing</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="racing 1" src="img/racing1.jpg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="racing2" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Drift Bike Racing</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="racing 2" src="img/racing2.jpg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="racing3" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Speed Racing Max</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="racing 3" src="img/racing3.png"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="kids1" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Princess Fashion Girl</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="kids 1" src="img/kids1.jpg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="kids2" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Kids Platformer</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="kids 2" src="img/kids2.png"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="kids3" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Kids River Run</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="kids 3" src="img/kids3.jpg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-
-                <div class="modal fade" id="war1" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">War of Civilizations</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="war 1" src="img/war1.jpg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="war2" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Age of World Domination</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="war 2" src="img/war2.jpg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="war3" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">War Commander Heroes</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="war 3" src="img/war3.png"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="puzzle1" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Mine Platformer</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="puzzle 1" src="img/puzzle1.jpg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="puzzle2" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Princess Brain Teaser</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="puzzle 2" src="img/puzzle2.jpg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-
-                <div class="modal fade" id="puzzle3" tabindex="-1" role="dialog" aria-hidden="true">
-                    <div class="modal-dialog">
-                        <div class="modal-content">
-                            <div class="modal-header">
-                                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;
-                                </button>
-                                <h4 class="modal-title text-center">Logic Quests</h4>
-                            </div>
-                            <div class="modal-body">
-                                <img class="thumbnail" alt="puzzle 3" src="img/puzzle3.jpg"/>
-                            </div>
-                        </div><!-- /.modal-content -->
-                    </div><!-- /.modal-dialog -->
-                </div><!-- /.modal -->
-                <!-- /Load Photo in Modal -->
-            </div>
-        </div>
-    </div>
-</div>
-<!-- /Games -->
-
-
-<!-- Contact -->
-<div id="contact">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-4 col-md-offset-4 text-center">
-                <h2>Contact</h2>
-                <h5> contact@hiddendimension.in</h5>
-            </div>
-        </div>
-    </div>
-</div>
-<!-- /Contact -->
-<!-- Footer -->
-<footer>
-    <div class="container">
-        <div class="row">
-            <div class="col-md-6 col-md-offset-3 text-center">
-                <ul class="list-inline">
-                    <li><a href="https://www.facebook.com/HiddenDimensionTechnology/"><i
-                            class="fa fa-facebook fa-2x"></i></a></li>
-                    <li><a href="https://www.instagram.com/hiddendimension.in/"><i
-                            class="service-icon fa fa-camera-retro fa-2x"></i></a></li>
-
-                    <li><a href="https://twitter.com/home"><i class="fa fa-twitter fa-2x"></a></i></li>
-
-                    <li><a href="https://hiddendimensiontechnology.blogspot.com/"><i
-                            class="fa fa-google-plus fa-2x"></a></i></li>
-                    <li><a href="https://www.linkedin.com/company/13292420/"><i class="fa fa-linkedin fa-2x"></i></a>
-                    </li>
-
-                    <!-- <li><i class="fa fa-pinterest fa-2x"></i></li> -->
-                </ul>
-            </div>
-            <div class="row">
-                <div class="col-md-6 col-md-offset-3 text-center">
-                    <em>Copyright &copy; Hidden Dimension Technology® 2024.</em>
+          <div class="services-grid reveal">
+            <!-- 1. Game Development -->
+            <div class="service-card reveal-stagger" style="--stagger: 0">
+              <img
+                src="assets/img/g3.jpg"
+                alt="Game Development"
+                class="service-card-bg"
+                loading="lazy"
+              />
+              <div class="service-card-tint grad-violet-purple"></div>
+              <div class="service-card-content">
+                <div class="service-icon-box grad-violet-purple">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="6" x2="10" y1="11" y2="11"></line>
+                    <line x1="8" x2="8" y1="9" y2="13"></line>
+                    <line x1="15" x2="15.01" y1="12" y2="12"></line>
+                    <line x1="18" x2="18.01" y1="10" y2="10"></line>
+                    <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"></path>
+                  </svg>
                 </div>
+                <h3 class="service-title">Game Development</h3>
+                <p class="service-desc">
+                  Full-cycle game development from concept to launch across all platforms
+                </p>
+              </div>
             </div>
-            <div class="row">
-                <div class="col-md-6 col-md-offset-3 text-center">
-                    <em>All rights reserved.</em>
+
+            <!-- 2. Virtual Reality -->
+            <div class="service-card reveal-stagger" style="--stagger: 1">
+              <img
+                src="assets/img/service-vr.jpg"
+                alt="Virtual Reality"
+                class="service-card-bg"
+                loading="lazy"
+              />
+              <div class="service-card-tint grad-purple-pink"></div>
+              <div class="service-card-content">
+                <div class="service-icon-box grad-purple-pink">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="6" cy="15" r="4"></circle>
+                    <circle cx="18" cy="15" r="4"></circle>
+                    <path d="M14 15a2 2 0 0 0-2-2 2 2 0 0 0-2 2"></path>
+                    <path d="M2.5 13 5 7c.7-1.3 1.4-2 3-2"></path>
+                    <path d="M21.5 13 19 7c-.7-1.3-1.5-2-3-2"></path>
+                  </svg>
                 </div>
+                <h3 class="service-title">Virtual Reality</h3>
+                <p class="service-desc">
+                  Immersive VR experiences that transport users to extraordinary worlds
+                </p>
+              </div>
             </div>
+
+            <!-- 3. Augmented Reality -->
+            <div class="service-card reveal-stagger" style="--stagger: 2">
+              <img
+                src="assets/img/service-ar.jpg"
+                alt="Augmented Reality"
+                class="service-card-bg"
+                loading="lazy"
+              />
+              <div class="service-card-tint grad-pink-fuchsia"></div>
+              <div class="service-card-content">
+                <div class="service-icon-box grad-pink-fuchsia">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                    <line x1="8" x2="16" y1="21" y2="21"></line>
+                    <line x1="12" x2="12" y1="17" y2="21"></line>
+                  </svg>
+                </div>
+                <h3 class="service-title">Augmented Reality</h3>
+                <p class="service-desc">
+                  AR solutions that blend digital content with the real world seamlessly
+                </p>
+              </div>
+            </div>
+
+            <!-- 4. Mixed Reality -->
+            <div class="service-card reveal-stagger" style="--stagger: 3">
+              <img
+                src="assets/img/service-mr.jpg"
+                alt="Mixed Reality"
+                class="service-card-bg"
+                loading="lazy"
+              />
+              <div class="service-card-tint grad-fuchsia-violet"></div>
+              <div class="service-card-content">
+                <div class="service-icon-box grad-fuchsia-violet">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="16" height="16" x="4" y="4" rx="2"></rect>
+                    <rect width="6" height="6" x="9" y="9" rx="1"></rect>
+                    <path d="M15 2v2"></path>
+                    <path d="M15 20v2"></path>
+                    <path d="M2 15h2"></path>
+                    <path d="M2 9h2"></path>
+                    <path d="M20 15h2"></path>
+                    <path d="M20 9h2"></path>
+                    <path d="M9 2v2"></path>
+                    <path d="M9 20v2"></path>
+                  </svg>
+                </div>
+                <h3 class="service-title">Mixed Reality</h3>
+                <p class="service-desc">
+                  Cutting-edge MR applications merging virtual and physical environments
+                </p>
+              </div>
+            </div>
+
+            <!-- 5. Multiplayer Systems -->
+            <div class="service-card reveal-stagger" style="--stagger: 4">
+              <img
+                src="assets/img/service-multiplayer.jpg"
+                alt="Multiplayer Systems"
+                class="service-card-bg"
+                loading="lazy"
+              />
+              <div class="service-card-tint grad-violet-pink"></div>
+              <div class="service-card-content">
+                <div class="service-icon-box grad-violet-pink">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                </div>
+                <h3 class="service-title">Multiplayer Systems</h3>
+                <p class="service-desc">
+                  Robust online multiplayer infrastructure for seamless player interactions
+                </p>
+              </div>
+            </div>
+
+            <!-- 6. Gamification -->
+            <div class="service-card reveal-stagger" style="--stagger: 5">
+              <img
+                src="assets/img/service-gamification.jpg"
+                alt="Gamification"
+                class="service-card-bg"
+                loading="lazy"
+              />
+              <div class="service-card-tint grad-purple-fuchsia"></div>
+              <div class="service-card-content">
+                <div class="service-icon-box grad-purple-fuchsia">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                    <path d="M4 22h16"></path>
+                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                  </svg>
+                </div>
+                <h3 class="service-title">Gamification</h3>
+                <p class="service-desc">
+                  Engaging gamification solutions that drive user engagement and loyalty
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
+      </section>
+
+      <!-- Stats Bar Section -->
+      <section class="stats-section">
+        <div class="stats-bg-band" aria-hidden="true"></div>
+        <div class="container-xl">
+          <div class="stats-grid reveal">
+            <div class="stat-item reveal-stagger" style="--stagger: 0">
+              <div class="stat-number-wrap">
+                <div class="stat-orb" aria-hidden="true"></div>
+                <div class="stat-number gradient-text-primary" data-count-to="50" data-count-suffix="+">0+</div>
+              </div>
+              <div class="stat-title">Games Delivered</div>
+              <div class="stat-subtitle">Bespoke games across all platforms</div>
+            </div>
+
+            <div class="stat-item reveal-stagger" style="--stagger: 1">
+              <div class="stat-number-wrap">
+                <div class="stat-orb" aria-hidden="true"></div>
+                <div class="stat-number gradient-text-primary" data-count-to="12" data-count-suffix="">0</div>
+              </div>
+              <div class="stat-title">Countries Served</div>
+              <div class="stat-subtitle">Partner teams across four continents</div>
+            </div>
+
+            <div class="stat-item reveal-stagger" style="--stagger: 2">
+              <div class="stat-number-wrap">
+                <div class="stat-orb" aria-hidden="true"></div>
+                <div class="stat-number gradient-text-primary" data-count-to="10" data-count-suffix="+">0+</div>
+              </div>
+              <div class="stat-title">Years Experience</div>
+              <div class="stat-subtitle">Industry expertise and innovation</div>
+            </div>
+
+            <div class="stat-item reveal-stagger" style="--stagger: 3">
+              <div class="stat-number-wrap">
+                <div class="stat-orb" aria-hidden="true"></div>
+                <div class="stat-number gradient-text-primary" data-count-to="7" data-count-suffix="">0</div>
+              </div>
+              <div class="stat-title">Technologies</div>
+              <div class="stat-subtitle">
+                AR, VR, MR, Mobile, Web, Multiplayer &amp; Online Games
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Project Section (Riftfall) -->
+      <section id="featured" class="featured-section">
+        <div class="featured-orb" aria-hidden="true"></div>
+        <div class="container-xl">
+          <div class="featured-header reveal">
+            <div>
+              <span class="section-eyebrow" style="margin-bottom: 0.75rem">Featured Project</span>
+              <h2 class="featured-heading">Our own IP, in development</h2>
+            </div>
+            <span class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              In Development
+            </span>
+          </div>
+
+          <div class="featured-card reveal">
+            <div class="featured-media">
+              <img src="assets/img/g4.jpg" alt="Riftfall" loading="lazy" />
+              <div class="featured-media-fade" aria-hidden="true"></div>
+            </div>
+            <div class="featured-body">
+              <div class="meta-row">
+                <span class="meta-pill">Multiplayer</span>
+                <span class="meta-year">2026</span>
+              </div>
+              <h3 class="featured-title">Riftfall</h3>
+              <p class="featured-hook">
+                A battle royale and extraction shooter in active development, built to hold 60fps
+                on mid-tier phones and cross-play with PC.
+              </p>
+              <p class="featured-detail">
+                Owned end to end: concept, gameplay engineering, netcode and economy, with seasonal
+                content planned from launch. One shared matchmaking stack keeps mobile and PC players
+                in the same pool without a second build.
+              </p>
+              <div class="featured-facts">
+                <div>
+                  <p class="fact-label">Mode</p>
+                  <p class="fact-value">Battle royale + extraction</p>
+                </div>
+                <div>
+                  <p class="fact-label">Frame target</p>
+                  <p class="fact-value">60fps on mid-tier</p>
+                </div>
+                <div>
+                  <p class="fact-label">Cross-play</p>
+                  <p class="fact-value">Mobile + PC</p>
+                </div>
+              </div>
+              <a href="#contact" class="featured-cta">
+                <span>Discuss a project like this</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Shipped Titles Portfolio Section -->
+      <section id="games" class="games-section">
+        <div class="container-xl">
+          <div class="games-header reveal">
+            <span class="section-eyebrow">Selected Work</span>
+            <h2 class="section-heading">
+              Shipped<span class="gradient-text-violet"> Titles</span>
+            </h2>
+            <p class="section-subtitle">
+              A sample of the portfolio across mobile, web and online. Full case studies with scope
+              and outcomes are available on request.
+            </p>
+          </div>
+
+          <div class="filter-pills reveal" role="tablist" aria-label="Game categories">
+            <button type="button" class="filter-pill active" data-category="All" role="tab" aria-selected="true">
+              All
+            </button>
+            <button type="button" class="filter-pill" data-category="Casino" role="tab" aria-selected="false">
+              Casino
+            </button>
+            <button type="button" class="filter-pill" data-category="Racing" role="tab" aria-selected="false">
+              Racing
+            </button>
+            <button type="button" class="filter-pill" data-category="Kids" role="tab" aria-selected="false">
+              Kids
+            </button>
+            <button type="button" class="filter-pill" data-category="War" role="tab" aria-selected="false">
+              War
+            </button>
+            <button type="button" class="filter-pill" data-category="Puzzle" role="tab" aria-selected="false">
+              Puzzle
+            </button>
+          </div>
+
+          <div id="gamesGrid" class="games-grid"></div>
+        </div>
+      </section>
+
+      <!-- Work With Us / Partners Section -->
+      <section id="partners" class="partners-section">
+        <div class="container-xl">
+          <div class="partners-header reveal">
+            <span class="section-eyebrow" style="margin-bottom: 0.75rem">Work With Us</span>
+            <h2 class="featured-heading" style="margin-bottom: 1.25rem">
+              Built for partners, not pitches
+            </h2>
+            <p class="partners-intro">
+              We plug into publisher roadmaps, platform programmes and co-development deals. Scope,
+              team and milestones are agreed before production starts.
+            </p>
+            <p class="partners-nda">
+              Most of our partner work sits under NDA, so the portfolio above is only part of the
+              picture. Ask for the studio deck and we can talk through the rest.
+            </p>
+          </div>
+
+          <div class="partners-grid reveal">
+            <div class="partner-card reveal-stagger" style="--stagger: 0">
+              <div class="partner-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path>
+                  <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"></path>
+                  <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"></path>
+                </svg>
+              </div>
+              <h3 class="partner-title">Full production</h3>
+              <p class="partner-desc">
+                Concept to launch, owned end to end with milestone-based delivery.
+              </p>
+            </div>
+
+            <div class="partner-card reveal-stagger" style="--stagger: 1">
+              <div class="partner-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <h3 class="partner-title">Co-development and porting</h3>
+              <p class="partner-desc">
+                Embed with an existing team, or take a shipped title to a new platform.
+              </p>
+            </div>
+
+            <div class="partner-card reveal-stagger" style="--stagger: 2">
+              <div class="partner-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+                </svg>
+              </div>
+              <h3 class="partner-title">Live ops and monetisation</h3>
+              <p class="partner-desc">
+                Seasonal content, economy tuning and store operations after launch.
+              </p>
+            </div>
+          </div>
+
+          <a href="#contact" class="featured-cta" style="margin-top: 2.5rem">
+            <span>Request our studio deck</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="contact-section">
+        <div class="contact-bg-accent" aria-hidden="true"></div>
+        <div class="contact-orb" aria-hidden="true"></div>
+        <div class="container-xl">
+          <div class="contact-grid">
+            <div class="reveal reveal-left">
+              <span class="section-eyebrow">Get in Touch</span>
+              <h2 class="section-heading">
+                Let's Create Something
+                <span class="gradient-text-primary"> Amazing</span>
+              </h2>
+              <p class="contact-intro">
+                Ready to bring your gaming vision to life? Our team of experts is here to help you
+                create unforgettable gaming experiences.
+              </p>
+
+              <div class="contact-info-list">
+                <a href="mailto:contact@hiddendimension.in" class="contact-info-card reveal-stagger" style="--stagger: 0">
+                  <div class="contact-info-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </div>
+                  <div class="contact-info-body">
+                    <div class="contact-info-label">Email Us</div>
+                    <div class="contact-info-value">contact@hiddendimension.in</div>
+                  </div>
+                  <span class="contact-info-arrow" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14"></path>
+                      <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                  </span>
+                </a>
+
+                <div class="contact-info-card reveal-stagger" style="--stagger: 1">
+                  <div class="contact-info-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div class="contact-info-body">
+                    <div class="contact-info-label">Studio</div>
+                    <div class="contact-info-value">Mumbai, India</div>
+                  </div>
+                  <span class="contact-info-arrow" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14"></path>
+                      <path d="m12 5 7 7-7 7"></path>
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form-wrap reveal reveal-right">
+              <div class="contact-form-halo" aria-hidden="true"></div>
+              <form id="contactForm" class="contact-form-card" novalidate>
+                <div class="form-row-2">
+                  <div class="form-group">
+                    <label for="contactName" class="form-label">Your Name</label>
+                    <input
+                      id="contactName"
+                      name="name"
+                      type="text"
+                      class="form-input"
+                      placeholder="John Doe"
+                      required
+                    />
+                  </div>
+                  <div class="form-group">
+                    <label for="contactEmail" class="form-label">Email Address</label>
+                    <input
+                      id="contactEmail"
+                      name="email"
+                      type="email"
+                      class="form-input"
+                      placeholder="john@example.com"
+                      required
+                    />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="contactSubject" class="form-label">Subject</label>
+                  <input
+                    id="contactSubject"
+                    name="subject"
+                    type="text"
+                    class="form-input"
+                    placeholder="How can we help?"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contactMessage" class="form-label">Message</label>
+                  <textarea
+                    id="contactMessage"
+                    name="message"
+                    class="form-textarea"
+                    placeholder="Tell us about your project..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                  <span>Send Message</span>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path>
+                    <path d="m21.854 2.147-10.94 10.939"></path>
+                  </svg>
+                </button>
+
+                <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="footer-bg" aria-hidden="true"></div>
+        <div class="container-xl">
+          <div class="footer-top-grid">
+            <div class="footer-brand-col">
+              <a href="#top" class="brand-link" style="margin-bottom: 1.5rem">
+                <img src="assets/img/hidden.png" alt="Hidden Dimension Logo" class="brand-logo" />
+                <span class="brand-name">
+                  <span>Hidden</span><span class="gradient-text-primary">Dimension</span>
+                </span>
+              </a>
+              <p class="footer-brand-desc">
+                Game development studio building original IP and partner titles across mobile, PC
+                and online.
+              </p>
+              <a href="mailto:contact@hiddendimension.in" class="footer-email">
+                contact@hiddendimension.in
+              </a>
+              <div class="social-row">
+                <a
+                  href="https://www.instagram.com/hiddendimension.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="Instagram"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                  </svg>
+                </a>
+                <a
+                  href="https://in.linkedin.com/company/hiddendimensiontechnology"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="LinkedIn"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect width="4" height="12" x="2" y="9"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </a>
+                <a
+                  href="https://www.youtube.com/@hiddendimensiontechnology"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="YouTube"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path>
+                    <path d="m10 15 5-3-5-3z"></path>
+                  </svg>
+                </a>
+                <a
+                  href="https://hiddendimensiontechnology.blogspot.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="social-btn"
+                  aria-label="Blog"
+                >
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"></path>
+                    <path d="M18 14h-8"></path>
+                    <path d="M15 18h-5"></path>
+                    <path d="M10 6h8v4h-8V6Z"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="footer-col-title">Studio</h4>
+              <ul class="footer-link-list">
+                <li><a href="#about" class="footer-link">About Us</a></li>
+                <li><a href="#services" class="footer-link">Services</a></li>
+                <li><a href="#games" class="footer-link">Our Games</a></li>
+                <li><a href="#partners" class="footer-link">Work With Us</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer-col-title">Contact</h4>
+              <ul class="footer-link-list">
+                <li><a href="mailto:contact@hiddendimension.in" class="footer-link">Email Us</a></li>
+                <li><a href="#contact" class="footer-link">Contact Form</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>&copy; 2026 Hidden Dimension Technology<sup>&reg;</sup>. All rights reserved.</p>
+            <div class="footer-location">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                <path d="M2 12h20"></path>
+              </svg>
+              <span>Mumbai, India</span>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Game Details Modal (matches reference G9 Dialog) -->
+    <div id="gameModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="gameModalTitle">
+      <div class="modal-panel">
+        <button type="button" class="modal-close" data-close-modal="gameModal" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+        <div class="modal-media-wrap">
+          <img id="gameModalImg" src="" alt="" class="modal-media" />
+          <div class="modal-media-fade" aria-hidden="true"></div>
+        </div>
+        <div class="modal-body">
+          <div class="meta-row" style="margin-bottom: 0.75rem">
+            <span id="gameModalCategory" class="meta-pill"></span>
+            <span id="gameModalYear" class="meta-year"></span>
+          </div>
+          <h3 id="gameModalTitle" class="modal-title"></h3>
+          <p id="gameModalDesc" class="modal-desc"></p>
+          <div class="modal-meta-grid">
+            <div>
+              <p class="fact-label">Platforms</p>
+              <p id="gameModalPlatforms" class="modal-meta-value"></p>
+            </div>
+            <div>
+              <p class="fact-label">Engagement</p>
+              <p id="gameModalScope" class="modal-meta-value"></p>
+            </div>
+          </div>
+          <a href="#contact" id="gameModalInquireBtn" class="featured-cta" style="margin-top: 1.75rem">
+            <span>Start a project like this</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
     </div>
-</footer>
-<!-- /Footer -->
-<!-- Bootstrap core JavaScript -->
-<!-- Placed at the end of the document so the pages load faster -->
-<script src="js/jquery.js"></script>
-<script src="js/jquery-scrolltofixed-min.js"></script>
-<script src="js/jquery.vegas.js"></script>
-<script src="js/jquery.mixitup.min.js"></script>
-<script src="js/jquery.validate.min.js"></script>
-<script src="js/script.js"></script>
-<script src="js/bootstrap.js"></script>
 
-<!-- Slideshow Background  -->
-<script>
-    $.vegas('slideshow', {
-        delay: 3000,
-        backgrounds: [
-            {src: './img/g1.jpg', fade: 2000},
-            {src: './img/g2.jpg', fade: 2000},
-            {src: './img/g3.jpg', fade: 2000},
-            {src: './img/g4.jpg', fade: 2000},
-            {src: './img/g5.jpg', fade: 2000},
-            {src: './img/g6.jpeg', fade: 2000},
-            {src: './img/g7.jpg', fade: 2000}
-        ]
-    })('overlay', {
-        src: './img/overlay.png'
-    });
-
-</script>
-<!-- /Slideshow Background -->
-<!-- Mixitup : Grid -->
-<script>
-    $(function () {
-        $('#Grid').mixitup();
-    });
-</script>
-<!-- /Mixitup : Grid -->
-
-<!-- Custom JavaScript for Smooth Scrolling - Put in a custom JavaScript file to clean this up -->
-<script>
-    $(function () {
-        $('a[href*=#]:not([href=#])').click(function () {
-            if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '')
-                || location.hostname == this.hostname) {
-
-                var target = $(this.hash);
-                target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
-                if (target.length) {
-                    $('html,body').animate({
-                        scrollTop: target.offset().top
-                    }, 1000);
-                    return false;
-                }
-            }
-        });
-    });
-</script>
-<!-- Navbar -->
-<script type="text/javascript">
-    $(document).ready(function () {
-        $('#nav').scrollToFixed();
-    });
-</script>
-<!-- /Navbar-->
-
-</body>
-
+    <script src="vendor/three.min.js"></script>
+    <script src="hero-scene.js"></script>
+    <script src="app.js"></script>
+  </body>
 </html>
